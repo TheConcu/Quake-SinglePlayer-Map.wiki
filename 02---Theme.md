@@ -8,7 +8,7 @@ A couple of images to solidify the idea.
 ![](https://github.com/TheConcu/Quake-SinglePlayer-Map/blob/main/wiki_images/AbandonedStoreImage.jpg)
 -------------------
 
-Which lead me to make a custom wad for the level. Which is a collection of textures that I am using that came from others already making the wads. You can find the credits to the wads used in the Credits page.
+Which lead me to make a custom wad for the level. Which is a collection of textures that I am using that came from others already making the wads. You can find the credits to the wads used in the [Credits](https://github.com/TheConcu/Quake-SinglePlayer-Map/wiki/Credits) page.
 
 ![](https://github.com/TheConcu/Quake-SinglePlayer-Map/blob/main/wiki_images/CustomWADImage.png)
 
