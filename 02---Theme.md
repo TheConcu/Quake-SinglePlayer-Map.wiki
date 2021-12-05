@@ -1,8 +1,6 @@
 # Theme Overview
-Grocery store then into hellish cavern
-- backrooms to hole to cavern
-- keys to departments
-- back tracking
+An Abandoned Store that has been taken over by evil.
+The idea came from the day to day grocery store with the story being that you are clearing the area of the enemies that terrorize it.
 
 # Key Questions
 ### Is the store like an outside market or modern day grocer store?
