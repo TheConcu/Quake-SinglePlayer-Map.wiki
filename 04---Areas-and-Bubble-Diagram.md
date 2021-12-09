@@ -1,4 +1,4 @@
-It more than fitting to add areas to fit the theme of the map. So, I came up with 7 areas for the theme.
+It's more than fitting to add areas to fit the theme of the map. So, I came up with 7 areas for the theme.
 # Bubble Diagram
 To help me design my idea for the map, I made an bubble diagram to show the flow of the map.
 ![](https://github.com/TheConcu/Quake-SinglePlayer-Map/blob/main/wiki_images/BubbleDiagram_SingleplayerQuakeMap.png)
@@ -6,7 +6,7 @@ To help me design my idea for the map, I made an bubble diagram to show the flow
 ## Main Lobby
 This area will hold as the central hub of the map.
 ### Gameplay
-When you start the level there would be enemies that you have to clear in order to progress. It will hold as a save area when progressing through the map.
+When you start the level there would be a couple of swarmers that you have to clear in order to progress. It will hold as a save area when progressing through the map.
 ## Aisles
 A area connected to the Main Lobby. 
 ### Gameplay
@@ -22,7 +22,7 @@ After going the first part of the Bakery, you will encounter the ranged enemy. A
 ## Meat Department
 The area of the grocery store that keeps all the meat.
 ### Gameplay
-The swarmer and ranged enemy will be blocking the way to the next area. Here the railgun will be given to the player.
+The swarmer and ranged enemy will be blocking the way to the lower area. Here the railgun will be given to the player.
 ## Downstairs Meat Department
 The lower level of the meat department. It is lower since meat is usually kept cold.
 ### Gameplay
@@ -30,4 +30,4 @@ This area holds the button to unlock the Backrooms area. The player will encount
 ## Backrooms
 The backrooms also known as the receiving department.
 ### Gameplay
-This will be the final battle for the player. Before the battle the player will fill up on ammo that is found around. All the role of enemies come at the player at once.
+This will be the final battle for the player. Before the battle the player will fill up on ammo and get the rocket launcher that is found. All the role of enemies come at the player at once.
