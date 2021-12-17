@@ -10,7 +10,7 @@ When you start the level there would be a couple of swarmers that you have to cl
 ## Aisles
 A area connected to the Main Lobby. 
 ### Gameplay
-It has full cover for the player to use. It will have swarmer enemies that would chase the player throughout the aisles.
+It has full cover for the player to use. It will have swarmer enemies that would chase the player throughout the aisles. As well as the button to open the bakery department.
 ## Bakery Department
 Like every grocery store the bakery department.
 ### Gameplay
@@ -18,7 +18,7 @@ It is the first area after the main lobby the player will go through. 2 enemy en
 ## Upstairs Bakery Department
 Another part of the Bakery Department. It is an upper level area because heat rises.
 ### Gameplay
-After going the first part of the Bakery, you will encounter the ranged enemy. After the next encounter the swarmer enemies come at you the ranger enemy will shot forcing the player to think about how to take on this challenge. Once clear, you can push a button that opens the meat department.
+After going the first part of the Bakery, you will encounter the ranged enemy. After the next encounter the swarmer enemies come at you the ranger enemy will shot forcing the player to think about how to take on this challenge. Once clear, you can collect the silver key that opens the meat department.
 ## Meat Department
 The area of the grocery store that keeps all the meat.
 ### Gameplay
@@ -26,7 +26,7 @@ The swarmer and ranged enemy will be blocking the way to the lower area. Here th
 ## Downstairs Meat Department
 The lower level of the meat department. It is lower since meat is usually kept cold.
 ### Gameplay
-This area holds the button to unlock the Backrooms area. The player will encounter the melee role enemy here. There will be a lot of tight spaces that give the melee and the swarmer enemies the upper hand.
+This area holds the gold key to unlock the Backrooms area. The player will encounter the melee role enemy here. There will be a lot of tight spaces that give the melee and the swarmer enemies the upper hand.
 ## Backrooms
 The backrooms also known as the receiving department.
 ### Gameplay
