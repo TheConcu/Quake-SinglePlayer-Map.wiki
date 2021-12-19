@@ -1,5 +1,5 @@
 
 
-## Playtest 1 - 
+## Playtest 
 ### Takeaways
 * 
