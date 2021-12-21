@@ -1,3 +1,4 @@
-# Design
+With the greybox for my map, I went and used the prototype wad that came with the Quake Level Design Starter Kit. Which made it easier to see and scale my map as I was designing it. With the top down to look at I made the floors first then made the walls to fit a setting of a store's wall height. Next, I added all the props, stairs, placement doors, and even section walls to the map. That helped me get a nicer idea of how I really wanted the map to look like.
 
 ## Video
+[![Youtube thumbnail](https://github.com/TheConcu/Quake-SinglePlayer-Map/blob/main/wiki_images/SingleplayerGreybox.png)](https://youtu.be/zTxHgLKs2W4)
