@@ -1,7 +1,7 @@
 Welcome to the _Shopping For Action_ wiki!
 
 
-Check out my design steps:
+Check out my design steps for making this map:
 * [Credits](https://github.com/TheConcu/Quake-SinglePlayer-Map/wiki/01---Credits)
 
 * [Theme](https://github.com/TheConcu/Quake-SinglePlayer-Map/wiki/02---Theme)
