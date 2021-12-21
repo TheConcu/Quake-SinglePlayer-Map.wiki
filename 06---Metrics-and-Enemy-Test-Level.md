@@ -39,6 +39,7 @@ How long is a long hallway / big room?
 
 ## Swarmer Enemy
 Rottweiler
+
 ![](https://static.wikia.nocookie.net/quake/images/4/41/Rottweiler_leap.jpg/revision/latest/scale-to-width-down/345?cb=20131113032706)
 * 64 x 64 x 64 volume
 * Tends to get stuck in ground if spawn on it.
@@ -59,6 +60,7 @@ Knight
 
 ## Ranged Enemy
 Enforcer
+
 ![](https://static.wikia.nocookie.net/quake/images/d/dd/Enforcer_fire2.jpg/revision/latest/scale-to-width-down/569?cb=20131113092842)
 * 32 x 32 x 64 volume
 * Health points - 80
@@ -69,6 +71,7 @@ Enforcer
 
 ## Heavy Enemy
 Death Knight
+
 ![](https://static.wikia.nocookie.net/quake/images/a/aa/Death_Knight_fire.jpg/revision/latest/scale-to-width-down/704?cb=20131112230503)
 * 32 x 32 64 volume
 * Health points - 250
