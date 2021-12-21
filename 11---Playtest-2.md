@@ -1,3 +1,0 @@
-## Playtest 
-### Takeaways
-* 
